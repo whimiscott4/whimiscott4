@@ -44,13 +44,13 @@ $\color{#103124}\textsf{ i like gori cuddly carnage, touhou, super scuffle, pac 
 
 
 
-$\color{#b12929}\textsf{ theres really nothing about myself tbh}$
+$\color{#b12929}\textsf{ Mo/t/Id[E]G}$
 
 
-$\color{#103124}\textsf{ whoever i can be somewhat harsh towards others on accident :(}$
+$\color{#103124}\textsf{ phleg/san }$
 
 
-$\color{#1a1a42}\textsf{ its rare but i try to control it, im sorry if i lashed out on you though }$
+$\color{#1a1a42}\textsf{/S/lOa[I]}$
 
 
 <img width="500" height="32" alt="webbrowser" src="https://github.com/user-attachments/assets/db8a8060-4040-457c-bfc8-7001699d3efd" />
