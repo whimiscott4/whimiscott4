@@ -124,18 +124,31 @@ $\color{#1a1a42 }\textsf{ WARNING SOME OF THESE VIDEOS ARE LOUD OR HAVE FLASHING
   <summary>video collection ig</summary>
   <p>
    
-https://github.com/user-attachments/assets/00be4c69-eb41-49c4-954e-021b55ebbe00
 
 
-https://github.com/user-attachments/assets/042c207d-cf37-412f-9c51-6caeaea1c5dd
+https://github.com/user-attachments/assets/f406f3df-8193-481d-93f0-354228bf4172
+
+
+
+
+
+https://github.com/user-attachments/assets/60bf315e-e1ea-4c48-98ef-93b0468cedf4
+
+
 
 
  
-https://github.com/user-attachments/assets/f062051f-80ad-48ed-b1a9-ac650e71c902
+
+
+https://github.com/user-attachments/assets/d2770243-0c5a-4d01-b39c-12c4fc109bf8
+
+
 
 https://github.com/user-attachments/assets/0926d8c8-ecd1-40a3-aad4-709a5d819bfb
 
-https://github.com/user-attachments/assets/1e7371f1-cffa-4b5b-90a6-550be9a5c6ab
+
+
+
 
 https://github.com/user-attachments/assets/aace4e35-10d4-4d40-9097-512839033393
 
