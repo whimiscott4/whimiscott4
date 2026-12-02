@@ -21,7 +21,7 @@
 
 
 
- $\color{#B3000C}\textsf{UHHH my name is whimiscott4 or ribbony hi }$ 
+ $\color{#B3000C}\textsf{UHHH my name is whimiscott4 or ribbony hi}$ 
   $\color{#DC3D2A\textsf{ you may know as the jx1dx1 is my dad/i am jx1's son guy}$ 
   
   $\color{#0DEF42}\textsf{  /S/lOa[I] phleg/san Mo/t/Id[E]G }$ 
