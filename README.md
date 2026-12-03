@@ -95,13 +95,8 @@ https://www.tumblr.com/whimiscott4
 
 https://whimiscott4.atabook.org/?page=1
 
-https://www.wattpad.com/user/whimiscott4
-
-https://jx1dx1ismydadokay.straw.page/
-
 https://guns.lol/whimiscott4
 
-https://r2.whiteboardfox.com/gallery/@Whimiscott4
 
 https://bsky.app/profile/whimiscott4.bsky.social
 
