@@ -3,6 +3,7 @@
 ( THIS IS WIP, IT IS NOT FINISHED YET, TAKE THIS WITH A GRAIN OF SALT.)
 (also offtopic but- OH GOD WHATS HAPPENING IM TURNING JOLLY NO ITS THAT TIME OF THE YEAR NOOOO)
 
+(also i had to pull one of my old githubs commits cause my laptop touchpadwas buns SORRYYYY guyssss)
 
 <img width="500" height="500" alt="a97dad5577bc91f7bef0cb070eb0bf43" src="https://github.com/user-attachments/assets/375d078e-9b42-4a1f-9745-6e0ba0ea8b0c" />
 
