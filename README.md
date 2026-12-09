@@ -45,7 +45,7 @@ $\color{#103124}\textsf{ i like gori cuddly carnage, touhou, super scuffle, pac 
 
 
 
-$\color{#b12929}\textsf{ Mo/t/Id[E]G}$
+$\color{#b12929}\textsf{ mo/t/Id[E]G}$
 
 
 $\color{#103124}\textsf{ phleg/san }$
